@@ -1,5 +1,9 @@
 # Predicting the Construction of New Highway Links
 
+## Contribution
+
+This paper provides an empirical model of how metropolitan highway networks expand in response to demand, construction costs, accessibility gains, and budget constraints. Using two decades of Twin Cities network history, it shows that links offering greater potential access are more likely to be built and provides a practical basis for forecasting future network evolution.
+
 ## Bibliographic Information
 
 - Row ID: `paper-2003-05`
